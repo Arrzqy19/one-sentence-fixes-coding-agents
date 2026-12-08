@@ -1,0 +1,1 @@
+Never report a task as done until you have run the project's tests and pasted the passing output; a claim without evidence is not completion.
